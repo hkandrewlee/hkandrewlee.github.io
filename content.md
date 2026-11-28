@@ -59,6 +59,10 @@ Talk given for SURIM (Stanford Undergraduate Research Institute in Mathematics),
 
 ### notes and expository
 
+**Optimal transport**
+
+Notes from MATH-GA 2610 (Topics in PDE: Optimal Transport) at NYU, taught by Nestor Guillen, Fall 2026. [[pdf]](files/optimal-transport-notes-2026.pdf) (in progress, last updated 11/28/26)
+
 **Measure theory**
 
 Notes from MATH 205A (Real Analysis) at Stanford, taught by Andrea Montanari, Fall 2024. [[pdf]](files/205a-notes-2024.pdf)
