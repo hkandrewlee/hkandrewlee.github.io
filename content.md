@@ -2,7 +2,7 @@
 
 ## about
 
-<img src="files/headshot.jpeg" alt="Andrew Woo-jong Lee" class="headshot">
+<img src="files/headshot.jpg" alt="Andrew Woo-jong Lee" class="headshot">
 
 I am a first-year PhD student in mathematics at NYU, supported by an NSF Graduate Research Fellowship. Aside from being a [mathematician](#mathematics), I am also a [philosopher](#philosophy) and an [artist](#art). I am Korean-American, raised in Hong Kong.
 
