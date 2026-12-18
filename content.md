@@ -24,7 +24,7 @@ I am a first-year PhD student in mathematics at NYU, supported by an NSF Graduat
 
 ## mathematics
 
-I am broadly interested in problems in geometry and topology, as well as the development of analytic, algebraic, and geometric tools used to understand them. 
+I am broadly interested in problems in geometry and topology, as well as the development of analytic, algebraic, and geometric tools used to understand them. I am currently working with Chao Li. 
 
 I am particularly interested in minimal surfaces, spin geometry, symplectic geometry (esp. *J*-holomorphic curves), and Riemann surfaces, as well as the various tools from geometric analysis used to understand them—e.g., differential geometry, geometric measure theory, functional analysis, and elliptic PDE. 
 
