@@ -194,4 +194,4 @@ I am a multi-disciplinary artist, interested in music, dance, and theater.
 
 ---
 
-This website was last updated in October 2026. 
+This website was last updated in December 2026. 
